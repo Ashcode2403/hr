@@ -10,9 +10,6 @@ const photos = [
   { src: '/images/C.jpeg', alt: 'Their wedding rings', className: 'gallery-wide' },
   { src: '/images/BB.jpeg', alt: 'A tender moment together', className: 'gallery-wide' },
   { src: '/images/D.jpeg', alt: 'Harikrishnan and Reshma sharing a smile', className: 'gallery-tall' },
-  { src: '/images/5444.jpeg', alt: 'Harikrishnan and Reshma together beneath the trees', className: 'gallery-tall' },
-  { src: '/images/333.jpeg', alt: 'Harikrishnan and Reshma sharing a smile', className: 'gallery-wide' },
-  { src: '/images/000.jpeg', alt: 'Harikrishnan and Reshma walking together', className: 'gallery-wide' },
 ];
 
 function Ornament() { return <div className="ornament" aria-hidden="true"><span />✳<span /></div>; }
