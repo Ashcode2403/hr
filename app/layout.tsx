@@ -4,7 +4,15 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Harikrishnan & Reshma | Wedding Invitation',
   description: 'Join Harikrishnan and Reshma as they begin their forever. Wedding celebrations, 29–31 January 2027.',
-  openGraph: { title: 'Harikrishnan & Reshma', description: 'A celebration of love, family and forever — 31 January 2027.' },
+  openGraph: {
+    title: 'Harikrishnan & Reshma',
+    description: 'A celebration of love, family and forever — 31 January 2027.',
+    images: [{ url: '/images/A.jpeg', alt: 'Harikrishnan and Reshma walking together' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [{ url: '/images/A.jpeg', alt: 'Harikrishnan and Reshma walking together' }],
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
